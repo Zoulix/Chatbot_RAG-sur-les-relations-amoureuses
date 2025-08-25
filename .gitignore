@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# Chroma vector store
+tem/chroma/
+
+# dotenv files
+*.env
+
+# PDF and docs (if you want to ignore them)
+# Docs/
+# *.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
